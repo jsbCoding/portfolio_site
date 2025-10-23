@@ -1,0 +1,13 @@
+.project_container{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.project_card{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    border: 2px, dotted black;
+    min-width: 200px;
+    height: 200px;
+}
